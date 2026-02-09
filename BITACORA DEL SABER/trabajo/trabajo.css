@@ -1,0 +1,26 @@
+body{
+    margin: 50px;
+    background-image: url(imagen\ 2.png);
+}
+
+.titulo{
+    font-size: 50px;
+    text-align: center;
+    font-family: raleway-uniquifier
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight>;
+    font-style: normal;
+}
+
+.texto{
+    font-size: 30px;
+}
+
+.lista{
+    font-size: 25px;
+}
+
+.subtitulo{
+    font-size: 32px;
+}

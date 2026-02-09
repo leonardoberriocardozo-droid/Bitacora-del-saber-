@@ -1,0 +1,71 @@
+/* Estilo básico pero bonito */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4ff;
+    margin: 0;
+    padding: 0;
+    background: url(https://sdmntprwestus2.oaiusercontent.com/files/00000000-21c0-61f8-8b9d-e4ab9229b227/raw?se=2025-08-14T00%3A41%3A11Z&sp=r&sv=2024-08-04&sr=b&scid=b8ae346b-772e-5307-919a-f087392133c5&skoid=02b7f7b5-29f8-416a-aeb6-99464748559d&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-13T20%3A18%3A07Z&ske=2025-08-14T20%3A18%3A07Z&sks=b&skv=2024-08-04&sig=iv7NgzqNl1AVHBwio00DdxogX7Q7WmGV/fdqEmPH3WU%3D) no-repeat center center fixed;
+}
+
+/* Encabezado */
+header {
+    background-color: #1b4bb2;
+    padding: 10px;
+    color: white;
+    text-align: center;
+}
+
+/* Contenedor principal */
+.contenido {
+    max-width: 400px;
+    margin: 50px auto;
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    color: #1b4bb2;
+}
+
+/* Campos de formulario */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #1b4bb2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0d2a63;
+}
+
+.extras {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.extras a {
+    color: #1b4bb2;
+    text-decoration: none;
+}
+
+.extras a:hover {
+    text-decoration: underline;
+}
